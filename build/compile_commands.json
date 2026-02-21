@@ -1,0 +1,8 @@
+[
+{
+  "directory": "E:/Code/MyProject/build",
+  "command": "E:\\msys64\\ucrt64\\bin\\g++.exe -g -o CMakeFiles\\myapp.dir\\main.cpp.obj -c E:\\Code\\MyProject\\main.cpp",
+  "file": "E:/Code/MyProject/main.cpp",
+  "output": "E:/Code/MyProject/build/CMakeFiles/myapp.dir/main.cpp.obj"
+}
+]
